@@ -1,5 +1,4 @@
-## Введение
-Раньше я пользовался этой [инструкцией](https://gist.github.com/cecilemuller/9492b848eb8fe46d462abeb26656c4f8#file-2019-https-localhost-md), но последний раз
+Оригинальная [инструкцией](https://gist.github.com/cecilemuller/9492b848eb8fe46d462abeb26656c4f8#file-2019-https-localhost-md)
 
 ОС Windows 11
 
